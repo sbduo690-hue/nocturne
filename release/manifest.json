@@ -1,48 +1,48 @@
 {
-  "version": "1.0.8",
-  "notes": "Auto Mine finds the blocks you pick and tunnels to them, around lava and caves, and closes the way behind it. Auto Base Finder teleports, finds a base, digs there and stops right outside. Also new: New Chunks, Elytra Autopilot, Logout Spots, Hole Fill, Self Trap, Mace Aura and Auto Mend.",
+  "version": "1.0.9",
+  "notes": "Auto Mine and Auto Base Finder now turn smoothly, look where they are going next and walk in straight lines over open ground.",
   "launcher": "2.1.0",
   "files": [
     {
-      "name": "Nocturne-1.0.8+26.1.2.jar",
+      "name": "Nocturne-1.0.9+26.1.2.jar",
       "target": "mods",
-      "sha256": "d1173c46f0b6454b1de51f60c22a9b736805f4b19d1ddc98422d4a7fb04425ac",
+      "sha256": "27af6bd99b9508116b7f592efc22fb3bc5f3ab371a988f8e7b42b6e2f0e79242",
       "minecraft": "26.1"
     },
     {
-      "name": "Nocturne-1.0.8+26.1.2.jar",
+      "name": "Nocturne-1.0.9+26.1.2.jar",
       "target": "mods",
-      "sha256": "d1173c46f0b6454b1de51f60c22a9b736805f4b19d1ddc98422d4a7fb04425ac",
+      "sha256": "27af6bd99b9508116b7f592efc22fb3bc5f3ab371a988f8e7b42b6e2f0e79242",
       "minecraft": "26.1.1"
     },
     {
-      "name": "Nocturne-1.0.8+26.1.2.jar",
+      "name": "Nocturne-1.0.9+26.1.2.jar",
       "target": "mods",
-      "sha256": "d1173c46f0b6454b1de51f60c22a9b736805f4b19d1ddc98422d4a7fb04425ac",
+      "sha256": "27af6bd99b9508116b7f592efc22fb3bc5f3ab371a988f8e7b42b6e2f0e79242",
       "minecraft": "26.1.2"
     },
     {
-      "name": "Nocturne-1.0.8+26.2.jar",
+      "name": "Nocturne-1.0.9+26.2.jar",
       "target": "mods",
-      "sha256": "b8f0ff6d0840011619811bbba4ef0cfe2bda576fdb4109c6dddc4b48c8118e74",
+      "sha256": "61dd9b02c6c7c5270c399d8c02ba389656a3eb84f98c5ee611de0b979bc8043a",
       "minecraft": "26.2"
     },
     {
-      "name": "Nocturne-1.0.8+26.3.jar",
+      "name": "Nocturne-1.0.9+26.3.jar",
       "target": "mods",
-      "sha256": "bd3c60e2c0312f965497c1774413a34d6d58533ed13a60673b227009f3f31245",
+      "sha256": "760b94f35903d025041737a6f37d7b67de1b5a17eb80944d64649c37a29508c3",
       "minecraft": "26.3"
     },
     {
-      "name": "Nocturne-1.0.8+26.4.1.jar",
+      "name": "Nocturne-1.0.9+26.4.1.jar",
       "target": "mods",
-      "sha256": "1fb8d9808a476a1c2f77a2360c5415f42af37e1b154e04ea06a58408eb988d24",
+      "sha256": "1efd19855fb60074d086e27b6a14a7abc5f25ad73d734beef4ab6c8e6bf85de7",
       "minecraft": "26.4"
     },
     {
-      "name": "Nocturne-1.0.8+26.4.1.jar",
+      "name": "Nocturne-1.0.9+26.4.1.jar",
       "target": "mods",
-      "sha256": "1fb8d9808a476a1c2f77a2360c5415f42af37e1b154e04ea06a58408eb988d24",
+      "sha256": "1efd19855fb60074d086e27b6a14a7abc5f25ad73d734beef4ab6c8e6bf85de7",
       "minecraft": "26.4.1"
     },
     {

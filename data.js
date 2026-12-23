@@ -1,5 +1,5 @@
 window.NOCTURNE = {
- "version": "1.0.8",
+ "version": "1.0.9",
  "versions": [
   "26.4.1",
   "26.4",
@@ -11,7 +11,7 @@ window.NOCTURNE = {
  ],
  "file": "download/Nocturnal-Launcher.exe",
  "size": 72,
- "sha256": "417dcb884f7ade9c888b43910690e921aa75eda65ab4f72dbbd5661b5103dd9a",
+ "sha256": "9756a3db1c25dfd763ba495e35582063f2d9eff40be1668d82eba9232879cce6",
  "modules": [
   [
    "Combat",
