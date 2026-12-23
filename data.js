@@ -1,5 +1,5 @@
 window.NOCTURNE = {
- "version": "2.1.0",
+ "version": "2.2.0",
  "versions": [
   "26.4.1",
   "26.4",
@@ -311,7 +311,7 @@ window.NOCTURNE = {
   [
    "Visuals",
    "Chams",
-   "Draws players as ghosts, clay, energy or crystal, with another colour behind walls"
+   "Draws players as ghosts, clay, energy, crystal or liquid chrome, with another colour behind walls"
   ],
   [
    "Visuals",
@@ -501,7 +501,7 @@ window.NOCTURNE = {
   [
    "Style",
    "Characters",
-   "Become an anime character"
+   "Become an anime character: nine to pick from"
   ],
   [
    "Style",
@@ -511,7 +511,7 @@ window.NOCTURNE = {
   [
    "Style",
    "Custom Sky",
-   "Galaxies, a black hole, an astral storm, a sea of stars and more"
+   "Liquid chrome that flows, galaxies, a black hole, an eclipse and more"
   ],
   [
    "Style",
@@ -556,7 +556,7 @@ window.NOCTURNE = {
   [
    "Style",
    "Item Glint",
-   "Your own colour, strength and speed for the shine of enchanted things"
+   "Liquid chrome or your own colour for the shine, on every weapon and all gear"
   ],
   [
    "Style",
@@ -566,7 +566,7 @@ window.NOCTURNE = {
   [
    "Style",
    "Kill Effects",
-   "Lightning, ice, a meteor or a magic gate when something you fought dies"
+   "Liquid chrome, a black hole, a meteor or fireworks when something you fought dies"
   ],
   [
    "Style",
@@ -776,6 +776,11 @@ window.NOCTURNE = {
  ],
  "previews": [
   {
+   "name": "Liquid chrome",
+   "text": "Molten black and white, or every colour, that never stops flowing. For the sky, the shine on your gear, glow, chams, capes and wings.",
+   "img": "p-fluid"
+  },
+  {
    "name": "Shaders",
    "text": "Sun rays, glow, soft shadows and haze in eight looks, with a slider for each. This is Cinematic at sunset.",
    "img": "p-shaders"
@@ -891,6 +896,22 @@ window.NOCTURNE = {
   [
    "Mage",
    "fig-4"
+  ],
+  [
+   "Reaper",
+   "fig-5"
+  ],
+  [
+   "Android",
+   "fig-6"
+  ],
+  [
+   "Frost",
+   "fig-7"
+  ],
+  [
+   "Chrome",
+   "fig-8"
   ]
  ],
  "blades": [

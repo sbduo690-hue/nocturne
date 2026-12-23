@@ -12,7 +12,7 @@ $('#versions').append(...D.versions.map(v => make('span', { textContent: v })));
 const solid = () => $('header').classList.toggle('solid', scrollY > innerHeight * .6); addEventListener('scroll', solid, { passive: true }); solid();
 
 // Skies
-const skies = [['Galaxy', '#b9a2ff'], ['Black hole', '#ffb765'], ['Ringed planet', '#e2c3a4'], ['Aurora', '#6fe3b4'], ['Anime day', '#8fd0ff'], ['Sunset', '#ff9d78'], ['Nebula', '#ff9bd2'], ['Blood moon', '#ff7a6b'], ['Astral storm', '#a9b4ff'], ['Ring world', '#c9b6a6'], ['Neon sunset', '#ff6fd0'], ['Star ocean', '#63dccf']];
+const skies = [['Galaxy', '#b9a2ff'], ['Black hole', '#ffb765'], ['Ringed planet', '#e2c3a4'], ['Aurora', '#6fe3b4'], ['Anime day', '#8fd0ff'], ['Sunset', '#ff9d78'], ['Nebula', '#ff9bd2'], ['Blood moon', '#ff7a6b'], ['Astral storm', '#a9b4ff'], ['Ring world', '#c9b6a6'], ['Neon sunset', '#ff6fd0'], ['Star ocean', '#63dccf'], ['Liquid chrome', '#e4e8f0'], ['Liquid colour', '#d9a6ff'], ['Eclipse', '#ffb48a'], ['Cotton candy', '#ffc2e2']];
 const shown = new Map([[1, $('#skies img')]]);
 let wanted = 1;
 function sky(i) {
