@@ -1,5 +1,5 @@
 window.NOCTURNE = {
- "version": "1.0.5",
+ "version": "1.0.6",
  "versions": [
   "26.4.1",
   "26.4",
@@ -11,7 +11,7 @@ window.NOCTURNE = {
  ],
  "file": "download/Nocturnal-Launcher.exe",
  "size": 71,
- "sha256": "c7a1e1b457fbf4b3cb71867606b93d6dce8ab8656ae43caee46e80ccab4d8686",
+ "sha256": "77687f385cc7bb3a53294868c719a19efbd81255f8f72dad748669dba3a0807a",
  "modules": [
   [
    "Combat",
@@ -381,7 +381,7 @@ window.NOCTURNE = {
   [
    "Base finding",
    "Sus Chunks",
-   "Rates how suspicious each chunk is"
+   "Rates how suspicious each chunk is, from what is in it and how it is arranged"
   ],
   [
    "Base finding",

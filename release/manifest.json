@@ -1,48 +1,48 @@
 {
-  "version": "1.0.5",
-  "notes": "Auto Anchor and Crystal Aura now do the whole combo at once, the moment someone is in range. Crystal Aura also places its own obsidian.",
+  "version": "1.0.6",
+  "notes": "Base Finder and Sus Chunks now recognise patterns: hidden rooms, strip mines, storage walls, item sorters, farms and more. They also know generated structures better.",
   "launcher": "2.1.0",
   "files": [
     {
-      "name": "Nocturne-1.0.5+26.1.2.jar",
+      "name": "Nocturne-1.0.6+26.1.2.jar",
       "target": "mods",
-      "sha256": "a3d2dba46cb3c1681af256fdc019864d12a95200e199854a2d5ad3622e125706",
+      "sha256": "37f43d89b51197d7280033119725cb274814349a1c2421f11a68c748300b0ce1",
       "minecraft": "26.1"
     },
     {
-      "name": "Nocturne-1.0.5+26.1.2.jar",
+      "name": "Nocturne-1.0.6+26.1.2.jar",
       "target": "mods",
-      "sha256": "a3d2dba46cb3c1681af256fdc019864d12a95200e199854a2d5ad3622e125706",
+      "sha256": "37f43d89b51197d7280033119725cb274814349a1c2421f11a68c748300b0ce1",
       "minecraft": "26.1.1"
     },
     {
-      "name": "Nocturne-1.0.5+26.1.2.jar",
+      "name": "Nocturne-1.0.6+26.1.2.jar",
       "target": "mods",
-      "sha256": "a3d2dba46cb3c1681af256fdc019864d12a95200e199854a2d5ad3622e125706",
+      "sha256": "37f43d89b51197d7280033119725cb274814349a1c2421f11a68c748300b0ce1",
       "minecraft": "26.1.2"
     },
     {
-      "name": "Nocturne-1.0.5+26.2.jar",
+      "name": "Nocturne-1.0.6+26.2.jar",
       "target": "mods",
-      "sha256": "b8f25ba3d8ace7e725705f5ee9a3910bd7b448b01956f8ad36d811745c3a487f",
+      "sha256": "283bd6324d8ad51ca865852193439b535c320a01d4daba2527ea8f543b62bbaf",
       "minecraft": "26.2"
     },
     {
-      "name": "Nocturne-1.0.5+26.3.jar",
+      "name": "Nocturne-1.0.6+26.3.jar",
       "target": "mods",
-      "sha256": "eaaf3f3028ece7c9057f1aedc63d4495d9977ef0e75df6e81f8f0520423c6361",
+      "sha256": "af6d814359106e1ee01f3359cd107dd2c992a8a3f1627ef72dc566bde679782d",
       "minecraft": "26.3"
     },
     {
-      "name": "Nocturne-1.0.5+26.4.1.jar",
+      "name": "Nocturne-1.0.6+26.4.1.jar",
       "target": "mods",
-      "sha256": "6af1b322acc85d8ef2e09b6f9cb56440f4f85e146d212a5ded4c014ba954fcfc",
+      "sha256": "397722829571fced078082ddc8dacd857c11c5e4d61fd40062ce62076f77a709",
       "minecraft": "26.4"
     },
     {
-      "name": "Nocturne-1.0.5+26.4.1.jar",
+      "name": "Nocturne-1.0.6+26.4.1.jar",
       "target": "mods",
-      "sha256": "6af1b322acc85d8ef2e09b6f9cb56440f4f85e146d212a5ded4c014ba954fcfc",
+      "sha256": "397722829571fced078082ddc8dacd857c11c5e4d61fd40062ce62076f77a709",
       "minecraft": "26.4.1"
     },
     {
