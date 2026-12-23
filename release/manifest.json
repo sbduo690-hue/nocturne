@@ -1,0 +1,91 @@
+{
+  "version": "1.0.4",
+  "notes": "New: Auto Anchor. It places, charges and explodes respawn anchors next to your target.",
+  "launcher": "2.1.0",
+  "files": [
+    {
+      "name": "Nocturne-1.0.4+26.1.2.jar",
+      "target": "mods",
+      "sha256": "65dad58966538dc5f3cc062851c429c190fa3f159dca739ac0e8ba02c2788c1a",
+      "minecraft": "26.1"
+    },
+    {
+      "name": "Nocturne-1.0.4+26.1.2.jar",
+      "target": "mods",
+      "sha256": "65dad58966538dc5f3cc062851c429c190fa3f159dca739ac0e8ba02c2788c1a",
+      "minecraft": "26.1.1"
+    },
+    {
+      "name": "Nocturne-1.0.4+26.1.2.jar",
+      "target": "mods",
+      "sha256": "65dad58966538dc5f3cc062851c429c190fa3f159dca739ac0e8ba02c2788c1a",
+      "minecraft": "26.1.2"
+    },
+    {
+      "name": "Nocturne-1.0.4+26.2.jar",
+      "target": "mods",
+      "sha256": "daf26068c53ee444ccdb255b42e535fa7f9be7353cbc1b005b9fc15fe847f030",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "Nocturne-1.0.4+26.3.jar",
+      "target": "mods",
+      "sha256": "90762b2882a96807f982ef004ee6e2ce116eb7ecafd6f6f423f4e948112424db",
+      "minecraft": "26.3"
+    },
+    {
+      "name": "Nocturne-1.0.4+26.4.1.jar",
+      "target": "mods",
+      "sha256": "563e549097a703e311d8fe53f9f6177be9fe7a97565c34d26d538fb3884f4162",
+      "minecraft": "26.4"
+    },
+    {
+      "name": "Nocturne-1.0.4+26.4.1.jar",
+      "target": "mods",
+      "sha256": "563e549097a703e311d8fe53f9f6177be9fe7a97565c34d26d538fb3884f4162",
+      "minecraft": "26.4.1"
+    },
+    {
+      "name": "Nocturne-Pack.zip",
+      "target": "resourcepacks",
+      "sha256": "b7eff49990e700cd13a91909a33c23dba64b9bc11fe02bad1dce0984b1a77f9f",
+      "minecraft": "26.1"
+    },
+    {
+      "name": "Nocturne-Pack.zip",
+      "target": "resourcepacks",
+      "sha256": "b7eff49990e700cd13a91909a33c23dba64b9bc11fe02bad1dce0984b1a77f9f",
+      "minecraft": "26.1.1"
+    },
+    {
+      "name": "Nocturne-Pack.zip",
+      "target": "resourcepacks",
+      "sha256": "b7eff49990e700cd13a91909a33c23dba64b9bc11fe02bad1dce0984b1a77f9f",
+      "minecraft": "26.1.2"
+    },
+    {
+      "name": "Nocturne-Pack.zip",
+      "target": "resourcepacks",
+      "sha256": "b7eff49990e700cd13a91909a33c23dba64b9bc11fe02bad1dce0984b1a77f9f",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "Nocturne-Pack.zip",
+      "target": "resourcepacks",
+      "sha256": "b7eff49990e700cd13a91909a33c23dba64b9bc11fe02bad1dce0984b1a77f9f",
+      "minecraft": "26.3"
+    },
+    {
+      "name": "Nocturne-Pack.zip",
+      "target": "resourcepacks",
+      "sha256": "b7eff49990e700cd13a91909a33c23dba64b9bc11fe02bad1dce0984b1a77f9f",
+      "minecraft": "26.4"
+    },
+    {
+      "name": "Nocturne-Pack.zip",
+      "target": "resourcepacks",
+      "sha256": "b7eff49990e700cd13a91909a33c23dba64b9bc11fe02bad1dce0984b1a77f9f",
+      "minecraft": "26.4.1"
+    }
+  ]
+}

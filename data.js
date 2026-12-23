@@ -11,7 +11,7 @@ window.NOCTURNE = {
  ],
  "file": "download/Nocturnal-Launcher.exe",
  "size": 71,
- "sha256": "9f8635d7d316a8bc0d62768b6c81eb613651f95e646681959d231826f756526d",
+ "sha256": "c61d0c1eb68e39d7e30ec1f39ea0e84dd54cebd05ba5a75be65e345b4fc38f0c",
  "modules": [
   [
    "Combat",
