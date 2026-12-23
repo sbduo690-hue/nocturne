@@ -1,48 +1,48 @@
 {
-  "version": "2.2.0",
-  "notes": "Liquid chrome sky, glint, glow and chams. Glint on every weapon and all gear. Four new characters, pets and skies, plus new wings, capes, kill effects and moods.",
+  "version": "2.2.1",
+  "notes": "Much smoother: characters, wings, capes, pets, boxes and colours cost far less, and the game makes much less garbage",
   "launcher": "3.0.0",
   "files": [
     {
-      "name": "Nocturne-2.2.0+26.1.2.jar",
+      "name": "Nocturne-2.2.1+26.1.2.jar",
       "target": "mods",
-      "sha256": "0dc657a236e3e49ccbe577e4cf0e25d87514cad2eed8623ee0d50a1085afb1b5",
+      "sha256": "fad8cee08ac6b2ac3710302704559539848520e243acf4c3e2ab8ab55cae80f8",
       "minecraft": "26.1"
     },
     {
-      "name": "Nocturne-2.2.0+26.1.2.jar",
+      "name": "Nocturne-2.2.1+26.1.2.jar",
       "target": "mods",
-      "sha256": "0dc657a236e3e49ccbe577e4cf0e25d87514cad2eed8623ee0d50a1085afb1b5",
+      "sha256": "fad8cee08ac6b2ac3710302704559539848520e243acf4c3e2ab8ab55cae80f8",
       "minecraft": "26.1.1"
     },
     {
-      "name": "Nocturne-2.2.0+26.1.2.jar",
+      "name": "Nocturne-2.2.1+26.1.2.jar",
       "target": "mods",
-      "sha256": "0dc657a236e3e49ccbe577e4cf0e25d87514cad2eed8623ee0d50a1085afb1b5",
+      "sha256": "fad8cee08ac6b2ac3710302704559539848520e243acf4c3e2ab8ab55cae80f8",
       "minecraft": "26.1.2"
     },
     {
-      "name": "Nocturne-2.2.0+26.2.jar",
+      "name": "Nocturne-2.2.1+26.2.jar",
       "target": "mods",
-      "sha256": "d34d2ac07e051ff87a8fd8bd5722b31e76e01950a495959b6deecfb1f789f80c",
+      "sha256": "bc6fefca97f28b7dcf4a3202c7ead80f08218c1453b020e7cd915f0a3234c3c1",
       "minecraft": "26.2"
     },
     {
-      "name": "Nocturne-2.2.0+26.3.jar",
+      "name": "Nocturne-2.2.1+26.3.jar",
       "target": "mods",
-      "sha256": "8dc948783e827ccd05294f7a393b5b76f88a2786d5652ea9bc9b1e622b636223",
+      "sha256": "8d72374afdd7c8a109e059098cfc694b61fac7ca313c1be7605502177ff88c9e",
       "minecraft": "26.3"
     },
     {
-      "name": "Nocturne-2.2.0+26.4.1.jar",
+      "name": "Nocturne-2.2.1+26.4.1.jar",
       "target": "mods",
-      "sha256": "eb53099b460f3c921bd1dbb937813f7ab044d24e547e037291a76f9ff97bff0f",
+      "sha256": "a4246c8f6d66beb6333184bf4fbb2b8d5137ced75fd135244342565eb7482c6e",
       "minecraft": "26.4"
     },
     {
-      "name": "Nocturne-2.2.0+26.4.1.jar",
+      "name": "Nocturne-2.2.1+26.4.1.jar",
       "target": "mods",
-      "sha256": "eb53099b460f3c921bd1dbb937813f7ab044d24e547e037291a76f9ff97bff0f",
+      "sha256": "a4246c8f6d66beb6333184bf4fbb2b8d5137ced75fd135244342565eb7482c6e",
       "minecraft": "26.4.1"
     },
     {
