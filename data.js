@@ -1,5 +1,5 @@
 window.NOCTURNE = {
- "version": "1.0.6",
+ "version": "1.0.8",
  "versions": [
   "26.4.1",
   "26.4",
@@ -10,8 +10,8 @@ window.NOCTURNE = {
   "26.1"
  ],
  "file": "download/Nocturnal-Launcher.exe",
- "size": 71,
- "sha256": "77687f385cc7bb3a53294868c719a19efbd81255f8f72dad748669dba3a0807a",
+ "size": 72,
+ "sha256": "417dcb884f7ade9c888b43910690e921aa75eda65ab4f72dbbd5661b5103dd9a",
  "modules": [
   [
    "Combat",
@@ -75,13 +75,28 @@ window.NOCTURNE = {
   ],
   [
    "Combat",
+   "Hole Fill",
+   "Fills the safe holes next to your target with obsidian"
+  ],
+  [
+   "Combat",
    "Kill Aura",
    "Attacks nearby targets when your weapon is charged"
   ],
   [
    "Combat",
+   "Mace Aura",
+   "Smashes with a mace from your hotbar while you fall onto someone"
+  ],
+  [
+   "Combat",
    "Reach",
    "Hit and build from further away"
+  ],
+  [
+   "Combat",
+   "Self Trap",
+   "Closes you in with obsidian from your feet to over your head"
   ],
   [
    "Combat",
@@ -117,6 +132,11 @@ window.NOCTURNE = {
    "Movement",
    "Boat Fly",
    "Fly any boat or mount you're steering. Sprint to go down"
+  ],
+  [
+   "Movement",
+   "Elytra Autopilot",
+   "Flies an elytra to a waypoint or coordinates and lands"
   ],
   [
    "Movement",
@@ -205,8 +225,13 @@ window.NOCTURNE = {
   ],
   [
    "Player",
+   "Auto Mend",
+   "Throws experience bottles at your feet until your Mending gear is repaired"
+  ],
+  [
+   "Player",
    "Auto Mine",
-   "Digs a straight tunnel the way you're facing"
+   "Finds the blocks you pick and mines them one after another by the quickest way"
   ],
   [
    "Player",
@@ -325,6 +350,11 @@ window.NOCTURNE = {
   ],
   [
    "Visuals",
+   "Logout Spots",
+   "Marks where players near you left the server"
+  ],
+  [
+   "Visuals",
    "Name Tags",
    "Names and health above targets, readable from far away"
   ],
@@ -360,6 +390,11 @@ window.NOCTURNE = {
   ],
   [
    "Base finding",
+   "Auto Base Finder",
+   "Teleports until it finds a base, digs there and stops right outside"
+  ],
+  [
+   "Base finding",
    "Base Finder",
    "Finds bases around you and rates whether they look intact or raided"
   ],
@@ -367,6 +402,11 @@ window.NOCTURNE = {
    "Base finding",
    "Death Marker",
    "Marks where you last died"
+  ],
+  [
+   "Base finding",
+   "New Chunks",
+   "Red land was never visited, green land was. Look for bases in green land"
   ],
   [
    "Base finding",
