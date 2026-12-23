@@ -1,5 +1,5 @@
 window.NOCTURNE = {
- "version": "1.0.3",
+ "version": "1.0.4",
  "versions": [
   "26.4.1",
   "26.4",
@@ -11,12 +11,17 @@ window.NOCTURNE = {
  ],
  "file": "download/Nocturnal-Launcher.exe",
  "size": 71,
- "sha256": "c041c86493c93276716b834471f3ffe460978b8d476b7ab96e1d3734f622f55d",
+ "sha256": "9f8635d7d316a8bc0d62768b6c81eb613651f95e646681959d231826f756526d",
  "modules": [
   [
    "Combat",
    "Aim Assist",
    "Gently turns you towards the target nearest your crosshair"
+  ],
+  [
+   "Combat",
+   "Auto Anchor",
+   "Places, charges and explodes respawn anchors next to targets"
   ],
   [
    "Combat",
