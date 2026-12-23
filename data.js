@@ -1,5 +1,5 @@
 window.NOCTURNE = {
- "version": "1.0.9",
+ "version": "2.0.0",
  "versions": [
   "26.4.1",
   "26.4",
@@ -10,8 +10,8 @@ window.NOCTURNE = {
   "26.1"
  ],
  "file": "download/Nocturnal-Launcher.exe",
- "size": 72,
- "sha256": "9756a3db1c25dfd763ba495e35582063f2d9eff40be1668d82eba9232879cce6",
+ "size": 74,
+ "sha256": "37fc7bd53858da3bca225abc321f41856d08a1523cd30d79d46cb963b13946bf",
  "modules": [
   [
    "Combat",
@@ -300,6 +300,11 @@ window.NOCTURNE = {
   ],
   [
    "Visuals",
+   "Chams",
+   "Draws players as ghosts, clay, energy or crystal, with another colour behind walls"
+  ],
+  [
+   "Visuals",
    "Chunk Borders",
    "Shows the edges of the chunk you're in"
   ],
@@ -335,6 +340,11 @@ window.NOCTURNE = {
   ],
   [
    "Visuals",
+   "Glow",
+   "A soft light around players, mobs and items, through walls"
+  ],
+  [
+   "Visuals",
    "Hole ESP",
    "Marks holes that are safe from crystals. Green is bedrock"
   ],
@@ -367,6 +377,16 @@ window.NOCTURNE = {
    "Visuals",
    "Shulker Peek",
    "Shows what's inside a shulker when you point at it"
+  ],
+  [
+   "Visuals",
+   "Skeleton",
+   "The bones of players, moving exactly as they do"
+  ],
+  [
+   "Visuals",
+   "Smooth Camera",
+   "A softer camera that follows, leans and lands gently"
   ],
   [
    "Visuals",
@@ -430,8 +450,28 @@ window.NOCTURNE = {
   ],
   [
    "Style",
+   "Afterimages",
+   "Crystal, energy or shadow copies of you that stay behind and fade"
+  ],
+  [
+   "Style",
+   "Ambient Life",
+   "Fireflies, butterflies, cave dust, spores and embers around you"
+  ],
+  [
+   "Style",
+   "Atmosphere",
+   "Your own fog, sky, clouds, water and lava"
+  ],
+  [
+   "Style",
    "Blades",
    "Katanas, scythes, knives, bows and tools"
+  ],
+  [
+   "Style",
+   "Block Outline",
+   "A glowing frame that glides from block to block and fills up as you mine"
   ],
   [
    "Style",
@@ -441,7 +481,7 @@ window.NOCTURNE = {
   [
    "Style",
    "Capes",
-   "Living capes: galaxies, flames or your own picture"
+   "Living capes: galaxies, dragon scales, stained glass or your own picture"
   ],
   [
    "Style",
@@ -456,7 +496,7 @@ window.NOCTURNE = {
   [
    "Style",
    "Custom Sky",
-   "Galaxies, auroras, a black hole and more"
+   "Galaxies, a black hole, an astral storm, a sea of stars and more"
   ],
   [
    "Style",
@@ -465,8 +505,33 @@ window.NOCTURNE = {
   ],
   [
    "Style",
+   "Explosion Show",
+   "Shockwaves, embers and a flash for crystals, anchors, TNT and creepers"
+  ],
+  [
+   "Style",
+   "Footprints",
+   "Glowing steps that slowly fade behind you"
+  ],
+  [
+   "Style",
+   "Hand Style",
+   "Move, resize and turn your hands, and choose how they swing"
+  ],
+  [
+   "Style",
+   "Hat",
+   "A cone of light, a halo, horns, a crown or your own planets"
+  ],
+  [
+   "Style",
    "Hit Effects",
-   "A burst of particles when you land a hit"
+   "A slash, a shock wave or a burst of particles when you land a hit"
+  ],
+  [
+   "Style",
+   "Hit Ripple",
+   "A slash, a ripple or flying shards right where your hit lands"
   ],
   [
    "Style",
@@ -475,8 +540,18 @@ window.NOCTURNE = {
   ],
   [
    "Style",
+   "Item Glint",
+   "Your own colour, strength and speed for the shine of enchanted things"
+  ],
+  [
+   "Style",
+   "Jump Circles",
+   "A ring of light where you jump and land"
+  ],
+  [
+   "Style",
    "Kill Effects",
-   "Lightning, petals or galaxy dust when something you fought dies"
+   "Lightning, ice, a meteor or a magic gate when something you fought dies"
   ],
   [
    "Style",
@@ -485,18 +560,53 @@ window.NOCTURNE = {
   ],
   [
    "Style",
+   "Orbit",
+   "Orbs, cards or swords that circle you"
+  ],
+  [
+   "Style",
    "Pet",
    "A little friend that follows you and joins your fights"
   ],
   [
    "Style",
+   "Place Effects",
+   "Blocks you place grow, drop or fade in with a pulse of light"
+  ],
+  [
+   "Style",
+   "Portal and Beacon Glow",
+   "Richer beams, and portals that swirl and light up what is around them"
+  ],
+  [
+   "Style",
    "Power Aura",
-   "Flames that grow with every hit you land"
+   "Flames, a magic circle or a storm that grows with every hit you land"
+  ],
+  [
+   "Style",
+   "Projectile Trails",
+   "Ribbons of light behind arrows, pearls, tridents, rockets and wind charges"
+  ],
+  [
+   "Style",
+   "Shaders",
+   "Glow, sun rays, soft shadows and cinematic colours. Picking a look sets the sliders"
   ],
   [
    "Style",
    "Sky Logo",
    "Your logo, glowing in the sky"
+  ],
+  [
+   "Style",
+   "Target Marker",
+   "Souls, runes, a helix, a crown or a lock around whoever you fight"
+  ],
+  [
+   "Style",
+   "Time and Weather",
+   "Endless sunsets, starry nights, rain or snow, just for you"
   ],
   [
    "Style",
@@ -506,7 +616,12 @@ window.NOCTURNE = {
   [
    "Style",
    "Trail",
-   "Leaves particles behind you"
+   "Leaves light, fire, flowers or particles behind you"
+  ],
+  [
+   "Style",
+   "Water Shine",
+   "Ripples, foam and splashes where things move, and sparkles on the water"
   ],
   [
    "Style",
@@ -516,12 +631,37 @@ window.NOCTURNE = {
   [
    "Style",
    "World Mood",
-   "Weather and seasons: petals, leaves, snow, falling stars and auroras"
+   "Petals, leaves, snow, lanterns, butterflies, falling stars and auroras"
+  ],
+  [
+   "Style",
+   "World Styles",
+   "Turns the whole world into a cartoon, a sketch, pixel art and more"
   ],
   [
    "Screen",
    "Alerts",
    "Tells you before something goes wrong"
+  ],
+  [
+   "Screen",
+   "Better Chat",
+   "A rounded chat with heads, times, counted repeats and a longer history"
+  ],
+  [
+   "Screen",
+   "Better Scoreboard",
+   "A rounded scoreboard you can move, without the red numbers"
+  ],
+  [
+   "Screen",
+   "Better Tab List",
+   "Players on rounded cards, with heads and their ping in numbers"
+  ],
+  [
+   "Screen",
+   "Better Tooltips",
+   "Item cards with a glow in the colour of their rarity, and what the numbers mean"
   ],
   [
    "Screen",
@@ -546,7 +686,12 @@ window.NOCTURNE = {
   [
    "Screen",
    "HUD",
-   "FPS, keystrokes, armour and more. Drag them anywhere"
+   "Everything on your screen, in six looks. Open the editor to move parts, change them one by one or pick a ready-made layout"
+  ],
+  [
+   "Screen",
+   "Inventory Effects",
+   "Inventories open softly over a blurred world, items grow under the mouse, your player turns"
   ],
   [
    "Screen",
@@ -567,6 +712,16 @@ window.NOCTURNE = {
    "Screen",
    "Radar",
    "A little map of who is around you"
+  ],
+  [
+   "Screen",
+   "Screenshot Studio",
+   "A preview in the corner after a screenshot, with buttons to copy and open it"
+  ],
+  [
+   "Screen",
+   "Smooth Hotbar",
+   "A rounded hotbar whose selection slides from slot to slot"
   ],
   [
    "Screen",
@@ -595,6 +750,26 @@ window.NOCTURNE = {
   ]
  ],
  "previews": [
+  {
+   "name": "Shaders",
+   "text": "Sun rays, glow, soft shadows and haze in eight looks, with a slider for each. This is Cinematic at sunset.",
+   "img": "p-shaders"
+  },
+  {
+   "name": "Glow and skeletons",
+   "text": "See players through walls as a soft glow, as ghosts or as skeletons. A marker circles whoever you fight.",
+   "img": "p-players"
+  },
+  {
+   "name": "HUD",
+   "text": "Armour, effects, a compass, graphs and more in six looks. Drag every part where you want it.",
+   "img": "p-hud"
+  },
+  {
+   "name": "Explosions",
+   "text": "Crystals and TNT send out a shock wave. Arrows and pearls leave glowing trails.",
+   "img": "p-boom"
+  },
   {
    "name": "ESP and name tags",
    "text": "Boxes around players, mobs and chests, right through walls and trees. Name tags show their health from far away.",

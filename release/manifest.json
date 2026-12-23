@@ -1,48 +1,48 @@
 {
-  "version": "1.0.9",
-  "notes": "Auto Mine and Auto Base Finder now turn smoothly, look where they are going next and walk in straight lines over open ground.",
-  "launcher": "2.1.0",
+  "version": "2.0.0",
+  "notes": "The biggest update yet: 31 new modules, shaders, player glow and skeletons, a new HUD and menu, 4 new skies, and lots of fixes.",
+  "launcher": "3.0.0",
   "files": [
     {
-      "name": "Nocturne-1.0.9+26.1.2.jar",
+      "name": "Nocturne-2.0.0+26.1.2.jar",
       "target": "mods",
-      "sha256": "27af6bd99b9508116b7f592efc22fb3bc5f3ab371a988f8e7b42b6e2f0e79242",
+      "sha256": "85bb725073da9780b8e630234e80283d7b094c91a2b9fe6b9a0b06866593fedb",
       "minecraft": "26.1"
     },
     {
-      "name": "Nocturne-1.0.9+26.1.2.jar",
+      "name": "Nocturne-2.0.0+26.1.2.jar",
       "target": "mods",
-      "sha256": "27af6bd99b9508116b7f592efc22fb3bc5f3ab371a988f8e7b42b6e2f0e79242",
+      "sha256": "85bb725073da9780b8e630234e80283d7b094c91a2b9fe6b9a0b06866593fedb",
       "minecraft": "26.1.1"
     },
     {
-      "name": "Nocturne-1.0.9+26.1.2.jar",
+      "name": "Nocturne-2.0.0+26.1.2.jar",
       "target": "mods",
-      "sha256": "27af6bd99b9508116b7f592efc22fb3bc5f3ab371a988f8e7b42b6e2f0e79242",
+      "sha256": "85bb725073da9780b8e630234e80283d7b094c91a2b9fe6b9a0b06866593fedb",
       "minecraft": "26.1.2"
     },
     {
-      "name": "Nocturne-1.0.9+26.2.jar",
+      "name": "Nocturne-2.0.0+26.2.jar",
       "target": "mods",
-      "sha256": "61dd9b02c6c7c5270c399d8c02ba389656a3eb84f98c5ee611de0b979bc8043a",
+      "sha256": "2982755b27d0c42d1b493e038329f1dfaa78ad486598170217889e1280fe2135",
       "minecraft": "26.2"
     },
     {
-      "name": "Nocturne-1.0.9+26.3.jar",
+      "name": "Nocturne-2.0.0+26.3.jar",
       "target": "mods",
-      "sha256": "760b94f35903d025041737a6f37d7b67de1b5a17eb80944d64649c37a29508c3",
+      "sha256": "f18b5582739c7f273b7367e0ee502f44ade199b116fab4ca7fe3db7259bb9fee",
       "minecraft": "26.3"
     },
     {
-      "name": "Nocturne-1.0.9+26.4.1.jar",
+      "name": "Nocturne-2.0.0+26.4.1.jar",
       "target": "mods",
-      "sha256": "1efd19855fb60074d086e27b6a14a7abc5f25ad73d734beef4ab6c8e6bf85de7",
+      "sha256": "6deb6751e5108dbcf6174af48365194124f73e34cd9eb71ef87c86a662e769f2",
       "minecraft": "26.4"
     },
     {
-      "name": "Nocturne-1.0.9+26.4.1.jar",
+      "name": "Nocturne-2.0.0+26.4.1.jar",
       "target": "mods",
-      "sha256": "1efd19855fb60074d086e27b6a14a7abc5f25ad73d734beef4ab6c8e6bf85de7",
+      "sha256": "6deb6751e5108dbcf6174af48365194124f73e34cd9eb71ef87c86a662e769f2",
       "minecraft": "26.4.1"
     },
     {
