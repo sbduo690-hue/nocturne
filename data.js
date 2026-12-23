@@ -1,5 +1,5 @@
 window.NOCTURNE = {
- "version": "2.0.0",
+ "version": "2.1.0",
  "versions": [
   "26.4.1",
   "26.4",
@@ -87,6 +87,11 @@ window.NOCTURNE = {
    "Combat",
    "Mace Aura",
    "Smashes with a mace from your hotbar while you fall onto someone"
+  ],
+  [
+   "Combat",
+   "Practice Mode",
+   "Bots that strafe, use totems and fight back, with a score. For your own worlds"
   ],
   [
    "Combat",
@@ -247,6 +252,11 @@ window.NOCTURNE = {
    "Player",
    "Auto Tool",
    "Switches to the fastest tool for the block you mine"
+  ],
+  [
+   "Player",
+   "Build Helper",
+   "Shows a build as a ghost and places its blocks for you"
   ],
   [
    "Player",
@@ -432,6 +442,11 @@ window.NOCTURNE = {
    "Base finding",
    "Portal Finder",
    "Marks portals and spawners in loaded chunks"
+  ],
+  [
+   "Base finding",
+   "Stash Memory",
+   "Remembers what's in every chest you open, so you can search them all"
   ],
   [
    "Base finding",
@@ -715,6 +730,11 @@ window.NOCTURNE = {
   ],
   [
    "Screen",
+   "Replay",
+   "Remembers the last 30 seconds. Watch them again with a free camera and slow motion"
+  ],
+  [
+   "Screen",
    "Screenshot Studio",
    "A preview in the corner after a screenshot, with buttons to copy and open it"
   ],
@@ -722,6 +742,11 @@ window.NOCTURNE = {
    "Screen",
    "Smooth Hotbar",
    "A rounded hotbar whose selection slides from slot to slot"
+  ],
+  [
+   "Screen",
+   "Spectator Alert",
+   "A big head flies in when an admin or anyone else starts spectating"
   ],
   [
    "Screen",
@@ -764,6 +789,26 @@ window.NOCTURNE = {
    "name": "HUD",
    "text": "Armour, effects, a compass, graphs and more in six looks. Drag every part where you want it.",
    "img": "p-hud"
+  },
+  {
+   "name": "Replay",
+   "text": "The last 30 seconds are always kept. Fly around in them, slow them down, or save them as a video.",
+   "img": "p-replay"
+  },
+  {
+   "name": "Practice Mode",
+   "text": "Bots that dodge, use totems and hit back, with a score for your aim, combos and crystals.",
+   "img": "p-practice"
+  },
+  {
+   "name": "Build Helper",
+   "text": "Load a build and see it as a ghost in your world. It places the blocks for you.",
+   "img": "p-build"
+  },
+  {
+   "name": "Spectator Alert",
+   "text": "When somebody starts spectating, their head drops in and tells you who it is.",
+   "img": "p-spectator"
   },
   {
    "name": "Explosions",
