@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nocturne client</title>
+<meta name="description" content="A Minecraft client with combat, movement, base finding and a whole lot of style. Free download for Windows.">
+<meta property="og:title" content="Nocturne client">
+<meta property="og:description" content="A Minecraft client with combat, movement, base finding and a whole lot of style.">
+<meta property="og:image" content="img/sky-1.webp">
+<meta name="theme-color" content="#0b0c13">
+<link rel="icon" href="favicon.ico">
+<link rel="preload" href="fonts/Inter-SemiBold.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <a class="brand" href="#top"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M11 0A10 10 0 1 0 20 14 8.5 8.5 0 0 1 11 0Z"/></svg>Nocturne</a>
+  <nav aria-label="Main"><a href="#previews">Previews</a><a href="#style">Style</a><a href="#modules">Modules</a><a href="#install">Install</a></nav>
+  <a class="button small" data-download href="#install">Download</a>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="skies" id="skies" aria-hidden="true"><img src="img/sky-1.webp" alt="" class="on" fetchpriority="high"></div>
+  <div class="pitch">
+    <h1>A Minecraft client made for the night</h1>
+    <p>Nocturne is a Minecraft client with <b data-count>90+</b> modules, from Kill Aura to base finding, and eight skies you can play under. This is one of them.</p>
+    <a class="button" data-download href="#install">Download for Windows</a>
+    <small data-facts>Free. Minecraft 26.1 to 26.4.1.</small>
+  </div>
+  <fieldset class="picker"><legend>Pick a sky</legend><div id="picker"></div></fieldset>
+</section>
+
+<section class="menu band">
+  <figure><img src="img/menu.webp" alt="The Nocturne menu open on Kill Aura, with its settings on the right" width="1500" height="980"></figure>
+  <div class="menunote">
+    <h2>One menu for everything</h2>
+    <p>Press Right Ctrl in the game. Search, set keys (mouse buttons too), save profiles and switch between nine themes. Every setting changes right away.</p>
+  </div>
+</section>
+
+<section class="band" id="previews">
+  <h2>See what's out there</h2>
+  <div class="stage">
+    <div class="tabs" role="tablist" aria-label="Previews" id="tabs"></div>
+    <figure id="view" role="tabpanel" tabindex="0"><img alt="" width="1920" height="1080"><figcaption></figcaption></figure>
+  </div>
+</section>
+
+<section class="cast" id="style">
+  <div class="band"><h2>Look like nobody else</h2><p>Five characters, wings, living capes, pets and a wheel of emotes. Show them only on you, or on everyone you see.</p></div>
+  <div class="figures" id="figures"></div>
+  <div class="band blades"><h3>And something sharp to hold</h3><div id="blades"></div></div>
+</section>
+
+<section class="band packs">
+  <h2>Same world, new textures</h2>
+  <p>Six texture packs are built in. Drag to compare.</p>
+  <div class="chips" id="packs" role="group" aria-label="Texture pack"></div>
+  <div class="compare" id="compare">
+    <img id="packA" alt="The test garden with the FPS pack" width="1920" height="1080">
+    <img id="packB" alt="" width="1920" height="1080">
+    <span class="tag a">FPS</span><span class="tag b" id="packName"></span><i aria-hidden="true"></i>
+    <input type="range" min="0" max="100" value="50" aria-label="Compare the two texture packs">
+  </div>
+</section>
+
+<section class="band" id="modules">
+  <div class="modhead"><h2>All <span data-count>90+</span> modules</h2><input type="search" id="search" placeholder="Search modules" aria-label="Search modules" autocomplete="off"></div>
+  <div class="chips" id="cats" role="group" aria-label="Category"></div>
+  <div id="list" aria-live="polite"></div>
+</section>
+
+<section class="install" id="install">
+  <div class="band">
+    <h2>In your game in a minute</h2>
+    <ol>
+      <li><img src="img/launcher-1.webp" alt="The launcher asking for your Minecraft folder" width="840" height="560" loading="lazy"><h3>Pick your folder</h3><p>OneClient, the normal Minecraft launcher or another launcher's instance. It checks that the folder works.</p></li>
+      <li><img src="img/launcher-2.webp" alt="The launcher's version list" width="840" height="560" loading="lazy"><h3>Pick your version</h3><p>You need Fabric for that version. The launcher tells you if it's missing.</p></li>
+      <li><img src="img/launcher-3.webp" alt="The launcher ready to install" width="840" height="560" loading="lazy"><h3>Install and play</h3><p>Your worlds, settings and other mods stay as they are. One button takes it all out again.</p></li>
+    </ol>
+    <div class="get">
+      <div><a class="button" data-download href="#install">Download for Windows</a><small data-facts></small></div>
+      <p class="versions" id="versions"></p>
+    </div>
+  </div>
+</section>
+
+<section class="band faq">
+  <h2>Good to know</h2>
+  <div>
+    <details open><summary>Can I get banned?</summary><p>Yes. Most public servers don't allow clients like this, and using it there can get you banned. Your own worlds, and servers that allow it, are fine.</p></details>
+    <details><summary>Windows says it doesn't know the app</summary><p>The launcher isn't signed, so Windows SmartScreen can warn you the first time. You can check that your download is the real one: its SHA-256 is <code data-hash></code></p></details>
+    <details><summary>How do I open the menu?</summary><p>Press Right Ctrl while you're in a world. You can change the key in the menu.</p></details>
+    <details><summary>How do I remove it?</summary><p>Open the launcher, go to Settings and press Uninstall. It only removes the files it added.</p></details>
+    <details><summary>Does it work on Mac or Linux?</summary><p>The launcher is only for 64-bit Windows.</p></details>
+  </div>
+</section>
+</main>
+
+<footer class="band"><span class="brand"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M11 0A10 10 0 1 0 20 14 8.5 8.5 0 0 1 11 0Z"/></svg>Nocturne</span><p>All pictures were taken in the game. Not made by or connected to Mojang or Microsoft.</p></footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
