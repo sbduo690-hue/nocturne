@@ -1,48 +1,48 @@
 {
-  "version": "1.0.4",
-  "notes": "New: Auto Anchor. It places, charges and explodes respawn anchors next to your target.",
+  "version": "1.0.5",
+  "notes": "Auto Anchor and Crystal Aura now do the whole combo at once, the moment someone is in range. Crystal Aura also places its own obsidian.",
   "launcher": "2.1.0",
   "files": [
     {
-      "name": "Nocturne-1.0.4+26.1.2.jar",
+      "name": "Nocturne-1.0.5+26.1.2.jar",
       "target": "mods",
-      "sha256": "65dad58966538dc5f3cc062851c429c190fa3f159dca739ac0e8ba02c2788c1a",
+      "sha256": "a3d2dba46cb3c1681af256fdc019864d12a95200e199854a2d5ad3622e125706",
       "minecraft": "26.1"
     },
     {
-      "name": "Nocturne-1.0.4+26.1.2.jar",
+      "name": "Nocturne-1.0.5+26.1.2.jar",
       "target": "mods",
-      "sha256": "65dad58966538dc5f3cc062851c429c190fa3f159dca739ac0e8ba02c2788c1a",
+      "sha256": "a3d2dba46cb3c1681af256fdc019864d12a95200e199854a2d5ad3622e125706",
       "minecraft": "26.1.1"
     },
     {
-      "name": "Nocturne-1.0.4+26.1.2.jar",
+      "name": "Nocturne-1.0.5+26.1.2.jar",
       "target": "mods",
-      "sha256": "65dad58966538dc5f3cc062851c429c190fa3f159dca739ac0e8ba02c2788c1a",
+      "sha256": "a3d2dba46cb3c1681af256fdc019864d12a95200e199854a2d5ad3622e125706",
       "minecraft": "26.1.2"
     },
     {
-      "name": "Nocturne-1.0.4+26.2.jar",
+      "name": "Nocturne-1.0.5+26.2.jar",
       "target": "mods",
-      "sha256": "daf26068c53ee444ccdb255b42e535fa7f9be7353cbc1b005b9fc15fe847f030",
+      "sha256": "b8f25ba3d8ace7e725705f5ee9a3910bd7b448b01956f8ad36d811745c3a487f",
       "minecraft": "26.2"
     },
     {
-      "name": "Nocturne-1.0.4+26.3.jar",
+      "name": "Nocturne-1.0.5+26.3.jar",
       "target": "mods",
-      "sha256": "90762b2882a96807f982ef004ee6e2ce116eb7ecafd6f6f423f4e948112424db",
+      "sha256": "eaaf3f3028ece7c9057f1aedc63d4495d9977ef0e75df6e81f8f0520423c6361",
       "minecraft": "26.3"
     },
     {
-      "name": "Nocturne-1.0.4+26.4.1.jar",
+      "name": "Nocturne-1.0.5+26.4.1.jar",
       "target": "mods",
-      "sha256": "563e549097a703e311d8fe53f9f6177be9fe7a97565c34d26d538fb3884f4162",
+      "sha256": "6af1b322acc85d8ef2e09b6f9cb56440f4f85e146d212a5ded4c014ba954fcfc",
       "minecraft": "26.4"
     },
     {
-      "name": "Nocturne-1.0.4+26.4.1.jar",
+      "name": "Nocturne-1.0.5+26.4.1.jar",
       "target": "mods",
-      "sha256": "563e549097a703e311d8fe53f9f6177be9fe7a97565c34d26d538fb3884f4162",
+      "sha256": "6af1b322acc85d8ef2e09b6f9cb56440f4f85e146d212a5ded4c014ba954fcfc",
       "minecraft": "26.4.1"
     },
     {

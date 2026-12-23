@@ -1,5 +1,5 @@
 window.NOCTURNE = {
- "version": "1.0.4",
+ "version": "1.0.5",
  "versions": [
   "26.4.1",
   "26.4",
@@ -11,7 +11,7 @@ window.NOCTURNE = {
  ],
  "file": "download/Nocturnal-Launcher.exe",
  "size": 71,
- "sha256": "c61d0c1eb68e39d7e30ec1f39ea0e84dd54cebd05ba5a75be65e345b4fc38f0c",
+ "sha256": "c7a1e1b457fbf4b3cb71867606b93d6dce8ab8656ae43caee46e80ccab4d8686",
  "modules": [
   [
    "Combat",
@@ -21,7 +21,7 @@ window.NOCTURNE = {
   [
    "Combat",
    "Auto Anchor",
-   "Places, charges and explodes respawn anchors next to targets"
+   "Places, charges and explodes an anchor in one go when someone is in range"
   ],
   [
    "Combat",
@@ -71,7 +71,7 @@ window.NOCTURNE = {
   [
    "Combat",
    "Crystal Aura",
-   "Places and explodes end crystals next to targets"
+   "Places obsidian and a crystal next to people in range and pops it at once"
   ],
   [
    "Combat",
