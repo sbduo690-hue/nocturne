@@ -1,48 +1,48 @@
 {
-  "version": "2.3.0",
-  "notes": "Base Finder rebuilt: much better at telling intact from raided and says how sure it is, reads giant bases whole, finds small hidden ones, joins the parts of one base, and no longer slows the game down",
+  "version": "2.3.1",
+  "notes": "Base Finder no longer calls an ender chest or a few things in a field a base, and small bases that load late are read right",
   "launcher": "3.0.0",
   "files": [
     {
-      "name": "Nocturne-2.3.0+26.1.2.jar",
+      "name": "Nocturne-2.3.1+26.1.2.jar",
       "target": "mods",
-      "sha256": "a31763440e3e1a0e9dfe9c382c06135791eb459f3de6a85e2684e68e09f9f62d",
+      "sha256": "6ac0e3d288cc3c00f39644f76c0b4115b42e55d3a5d3d13f7d51a5d0d6fb487f",
       "minecraft": "26.1"
     },
     {
-      "name": "Nocturne-2.3.0+26.1.2.jar",
+      "name": "Nocturne-2.3.1+26.1.2.jar",
       "target": "mods",
-      "sha256": "a31763440e3e1a0e9dfe9c382c06135791eb459f3de6a85e2684e68e09f9f62d",
+      "sha256": "6ac0e3d288cc3c00f39644f76c0b4115b42e55d3a5d3d13f7d51a5d0d6fb487f",
       "minecraft": "26.1.1"
     },
     {
-      "name": "Nocturne-2.3.0+26.1.2.jar",
+      "name": "Nocturne-2.3.1+26.1.2.jar",
       "target": "mods",
-      "sha256": "a31763440e3e1a0e9dfe9c382c06135791eb459f3de6a85e2684e68e09f9f62d",
+      "sha256": "6ac0e3d288cc3c00f39644f76c0b4115b42e55d3a5d3d13f7d51a5d0d6fb487f",
       "minecraft": "26.1.2"
     },
     {
-      "name": "Nocturne-2.3.0+26.2.jar",
+      "name": "Nocturne-2.3.1+26.2.jar",
       "target": "mods",
-      "sha256": "b929c280c73c5a1480342308149f2cd3e4ff384c4ccaa28541d9c15c4268de04",
+      "sha256": "6322a91a96a9c537eb3eb6775fe5c549369dd874cb752c61d5181af6cb6f7147",
       "minecraft": "26.2"
     },
     {
-      "name": "Nocturne-2.3.0+26.3.jar",
+      "name": "Nocturne-2.3.1+26.3.jar",
       "target": "mods",
-      "sha256": "e1d4e34e3cf651799b9a035546592c609f1ec6eae4d8996c1dd500d1432a6416",
+      "sha256": "9dd274498786a26d7879f50b2c02d1dc460df8b083e544c4bbb7d185945a87d8",
       "minecraft": "26.3"
     },
     {
-      "name": "Nocturne-2.3.0+26.4.1.jar",
+      "name": "Nocturne-2.3.1+26.4.1.jar",
       "target": "mods",
-      "sha256": "3989e29921dda3dd5eb6648a01da347dd923090c8924f0df3185caac1cad0800",
+      "sha256": "16151b2ec240f2c57502f8592e5fb615f50965fbb113881085b6925e7dfd6603",
       "minecraft": "26.4"
     },
     {
-      "name": "Nocturne-2.3.0+26.4.1.jar",
+      "name": "Nocturne-2.3.1+26.4.1.jar",
       "target": "mods",
-      "sha256": "3989e29921dda3dd5eb6648a01da347dd923090c8924f0df3185caac1cad0800",
+      "sha256": "16151b2ec240f2c57502f8592e5fb615f50965fbb113881085b6925e7dfd6603",
       "minecraft": "26.4.1"
     },
     {
