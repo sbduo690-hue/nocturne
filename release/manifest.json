@@ -1,48 +1,48 @@
 {
-  "version": "2.2.1",
-  "notes": "Much smoother: characters, wings, capes, pets, boxes and colours cost far less, and the game makes much less garbage",
+  "version": "2.3.0",
+  "notes": "Base Finder rebuilt: much better at telling intact from raided and says how sure it is, reads giant bases whole, finds small hidden ones, joins the parts of one base, and no longer slows the game down",
   "launcher": "3.0.0",
   "files": [
     {
-      "name": "Nocturne-2.2.1+26.1.2.jar",
+      "name": "Nocturne-2.3.0+26.1.2.jar",
       "target": "mods",
-      "sha256": "fad8cee08ac6b2ac3710302704559539848520e243acf4c3e2ab8ab55cae80f8",
+      "sha256": "a31763440e3e1a0e9dfe9c382c06135791eb459f3de6a85e2684e68e09f9f62d",
       "minecraft": "26.1"
     },
     {
-      "name": "Nocturne-2.2.1+26.1.2.jar",
+      "name": "Nocturne-2.3.0+26.1.2.jar",
       "target": "mods",
-      "sha256": "fad8cee08ac6b2ac3710302704559539848520e243acf4c3e2ab8ab55cae80f8",
+      "sha256": "a31763440e3e1a0e9dfe9c382c06135791eb459f3de6a85e2684e68e09f9f62d",
       "minecraft": "26.1.1"
     },
     {
-      "name": "Nocturne-2.2.1+26.1.2.jar",
+      "name": "Nocturne-2.3.0+26.1.2.jar",
       "target": "mods",
-      "sha256": "fad8cee08ac6b2ac3710302704559539848520e243acf4c3e2ab8ab55cae80f8",
+      "sha256": "a31763440e3e1a0e9dfe9c382c06135791eb459f3de6a85e2684e68e09f9f62d",
       "minecraft": "26.1.2"
     },
     {
-      "name": "Nocturne-2.2.1+26.2.jar",
+      "name": "Nocturne-2.3.0+26.2.jar",
       "target": "mods",
-      "sha256": "bc6fefca97f28b7dcf4a3202c7ead80f08218c1453b020e7cd915f0a3234c3c1",
+      "sha256": "b929c280c73c5a1480342308149f2cd3e4ff384c4ccaa28541d9c15c4268de04",
       "minecraft": "26.2"
     },
     {
-      "name": "Nocturne-2.2.1+26.3.jar",
+      "name": "Nocturne-2.3.0+26.3.jar",
       "target": "mods",
-      "sha256": "8d72374afdd7c8a109e059098cfc694b61fac7ca313c1be7605502177ff88c9e",
+      "sha256": "e1d4e34e3cf651799b9a035546592c609f1ec6eae4d8996c1dd500d1432a6416",
       "minecraft": "26.3"
     },
     {
-      "name": "Nocturne-2.2.1+26.4.1.jar",
+      "name": "Nocturne-2.3.0+26.4.1.jar",
       "target": "mods",
-      "sha256": "a4246c8f6d66beb6333184bf4fbb2b8d5137ced75fd135244342565eb7482c6e",
+      "sha256": "3989e29921dda3dd5eb6648a01da347dd923090c8924f0df3185caac1cad0800",
       "minecraft": "26.4"
     },
     {
-      "name": "Nocturne-2.2.1+26.4.1.jar",
+      "name": "Nocturne-2.3.0+26.4.1.jar",
       "target": "mods",
-      "sha256": "a4246c8f6d66beb6333184bf4fbb2b8d5137ced75fd135244342565eb7482c6e",
+      "sha256": "3989e29921dda3dd5eb6648a01da347dd923090c8924f0df3185caac1cad0800",
       "minecraft": "26.4.1"
     },
     {
