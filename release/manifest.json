@@ -1,48 +1,48 @@
 {
-  "version": "2.3.1",
-  "notes": "Base Finder no longer calls an ender chest or a few things in a field a base, and small bases that load late are read right",
+  "version": "2.3.2",
+  "notes": "Auto Mine goes straight from ore to ore without coming back up, and only blocks the way behind it now and then or when something is after you",
   "launcher": "3.0.0",
   "files": [
     {
-      "name": "Nocturne-2.3.1+26.1.2.jar",
+      "name": "Nocturne-2.3.2+26.1.2.jar",
       "target": "mods",
-      "sha256": "6ac0e3d288cc3c00f39644f76c0b4115b42e55d3a5d3d13f7d51a5d0d6fb487f",
+      "sha256": "681d296633232413f3f38b41c2aee2b85d8b28326e68f455501fe50a921d8660",
       "minecraft": "26.1"
     },
     {
-      "name": "Nocturne-2.3.1+26.1.2.jar",
+      "name": "Nocturne-2.3.2+26.1.2.jar",
       "target": "mods",
-      "sha256": "6ac0e3d288cc3c00f39644f76c0b4115b42e55d3a5d3d13f7d51a5d0d6fb487f",
+      "sha256": "681d296633232413f3f38b41c2aee2b85d8b28326e68f455501fe50a921d8660",
       "minecraft": "26.1.1"
     },
     {
-      "name": "Nocturne-2.3.1+26.1.2.jar",
+      "name": "Nocturne-2.3.2+26.1.2.jar",
       "target": "mods",
-      "sha256": "6ac0e3d288cc3c00f39644f76c0b4115b42e55d3a5d3d13f7d51a5d0d6fb487f",
+      "sha256": "681d296633232413f3f38b41c2aee2b85d8b28326e68f455501fe50a921d8660",
       "minecraft": "26.1.2"
     },
     {
-      "name": "Nocturne-2.3.1+26.2.jar",
+      "name": "Nocturne-2.3.2+26.2.jar",
       "target": "mods",
-      "sha256": "6322a91a96a9c537eb3eb6775fe5c549369dd874cb752c61d5181af6cb6f7147",
+      "sha256": "22be6f1390c50dc3e5420a172de474c3736d39326523bb032812c3b7e09c1b9c",
       "minecraft": "26.2"
     },
     {
-      "name": "Nocturne-2.3.1+26.3.jar",
+      "name": "Nocturne-2.3.2+26.3.jar",
       "target": "mods",
-      "sha256": "9dd274498786a26d7879f50b2c02d1dc460df8b083e544c4bbb7d185945a87d8",
+      "sha256": "3198b1be18dfe31d03d59c5b1eb837c94d7d38edc450919423c1d208f2fffa23",
       "minecraft": "26.3"
     },
     {
-      "name": "Nocturne-2.3.1+26.4.1.jar",
+      "name": "Nocturne-2.3.2+26.4.1.jar",
       "target": "mods",
-      "sha256": "16151b2ec240f2c57502f8592e5fb615f50965fbb113881085b6925e7dfd6603",
+      "sha256": "951d4bcc496eb730f9be7dc0faf4e066175ff1ac6adc39b5d262ab877e3e6f37",
       "minecraft": "26.4"
     },
     {
-      "name": "Nocturne-2.3.1+26.4.1.jar",
+      "name": "Nocturne-2.3.2+26.4.1.jar",
       "target": "mods",
-      "sha256": "16151b2ec240f2c57502f8592e5fb615f50965fbb113881085b6925e7dfd6603",
+      "sha256": "951d4bcc496eb730f9be7dc0faf4e066175ff1ac6adc39b5d262ab877e3e6f37",
       "minecraft": "26.4.1"
     },
     {
