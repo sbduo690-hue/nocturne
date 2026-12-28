@@ -1,5 +1,5 @@
 window.NOCTURNE = {
- "version": "2.3.2",
+ "version": "2.3.3",
  "versions": [
   "26.4.1",
   "26.4",
