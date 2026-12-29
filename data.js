@@ -1,5 +1,5 @@
 window.NOCTURNE = {
- "version": "2.3.3",
+ "version": "2.4.0",
  "versions": [
   "26.4.1",
   "26.4",
@@ -568,6 +568,11 @@ window.NOCTURNE = {
    "Style",
    "Kill Effects",
    "Liquid chrome, a black hole, a meteor or fireworks when something you fought dies"
+  ],
+  [
+   "Style",
+   "Lyrics",
+   "The words of your song pop up in your face, and break when you hit them. Song names are looked up on lrclib.net"
   ],
   [
    "Style",
